@@ -28,7 +28,7 @@ Veillez à maintenir la modularité du code. Si de nouvelles fonctionnalités so
 Gestion Erreurs
 Continuez à améliorer la gestion des erreurs pour rendre le programme robuste. Ajoutez des messages d'erreur clairs et informatifs pour faciliter le débogage.
 
-Pistes d'Évolution à Moyen Terme : 
+## Pistes d'Évolution à Moyen Terme : 
 
 Interface Utilisateur
 Envisagez de développer une interface utilisateur graphique pour rendre le programme plus convivial.
