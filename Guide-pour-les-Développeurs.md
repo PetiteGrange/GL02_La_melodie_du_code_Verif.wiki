@@ -22,21 +22,26 @@ objectsToGIFT.js: Module pour convertir des objets en format GIFT.
 ## Bonnes Pratiques :
 
 
-Modularité
+Modularité 
+
 Veillez à maintenir la modularité du code. Si de nouvelles fonctionnalités sont ajoutées, envisagez de créer de nouveaux modules ou de réorganiser le code pour éviter une complexité excessive.
 
 Gestion Erreurs
+
 Continuez à améliorer la gestion des erreurs pour rendre le programme robuste. Ajoutez des messages d'erreur clairs et informatifs pour faciliter le débogage.
 
 ## Pistes d'Évolution à Moyen Terme : 
 
 Interface Utilisateur
+
 Envisagez de développer une interface utilisateur graphique pour rendre le programme plus convivial.
 
 Base de Données
+
 Intégrez une base de données pour stocker les questionnaires et les résultats, offrant une meilleure extensibilité.
 
 Fonctionnalités Avancées
+
 Ajoutez des fonctionnalités avancées telles que la génération automatique de questionnaires, l'exportation vers d'autres formats, etc.
 
 
