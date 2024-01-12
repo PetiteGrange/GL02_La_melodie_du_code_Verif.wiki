@@ -1,5 +1,7 @@
 Bienvenue dans le Guide pour les Développeurs du Projet GL02_A23. Ce guide vise à fournir aux développeurs une compréhension approfondie de l'organisation du code existant et à explorer les pistes d'évolution à moyen terme.
 
+## Organisation du code :
+
 Le code destinés à la reconnaissance des commandes ainsi que des méthodes de fonctionnement se situe dans le main.js . La technologie [Caporal](https://caporal.io/) a été utilisé pour traité les différentes commandes. Chaque commande y est inclus et redirige vers l'implémentation de celle-ci.
 
 Le programme est organisé en modules pour une meilleure modularité et facilité de maintenance. Voici une vue d'ensemble de la structure du dossier :
@@ -17,7 +19,7 @@ objectsToGIFT.js: Module pour convertir des objets en format GIFT.
 
 
 
-Bonnes Pratiques :
+## Bonnes Pratiques :
 
 
 Modularité
